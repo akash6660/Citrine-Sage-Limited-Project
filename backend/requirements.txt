@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+openai
+pypdf
+youtube-transcript-api
+langchain
+python-dotenv
